@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divulgações da Belezinha</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f8f8;
+      color: #333;
+    }
+    header {
+      background: #ff3366;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    main {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    .item {
+      margin-bottom: 25px;
+      padding: 15px;
+      border: 1px solid #eee;
+      border-radius: 10px;
+      background: #fafafa;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: white;
+      margin-top: 40px;
+    }
+    a.button {
+      display: inline-block;
+      background: #ff3366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+    a.button:hover {
+      background: #ff6688;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Divulgações da Belezinha 💖</h1>
+    <p>O lugar perfeito pra você descobrir novidades e promoções!</p>
+  </header>
+
+  <main>
+    <h2>Destaques Recentes</h2>
+
+    <div class="item">
+      <h3>Promoção de Acessórios</h3>
+      <p>Confira os colares, anéis e pulseiras com descontos especiais!</p>
+      <a href="#" class="button">Ver mais</a>
+    </div>
+
+    <div class="item">
+      <h3>Novos Produtos 💅</h3>
+      <p>Chegaram novas tendências que você vai amar. Aproveite!</p>
+      <a href="#" class="button">Ver novidades</a>
+    </div>
+
+    <div class="item">
+      <h3>Entre em Contato</h3>
+      <p>Quer divulgar algo aqui? Envie uma mensagem!</p>
+      <a href="mailto:seuemail@gmail.com" class="button">Enviar e-mail</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Divulgações da Belezinha | Feito com ❤️ em São Vicente</p>
+  </footer>
+</body>
+</html>
